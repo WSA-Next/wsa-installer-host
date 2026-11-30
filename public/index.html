@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d1a">
+  <meta name="description" content="Taimur Ahmad — Software Engineering Enthusiast, technical problem solver and AI-assisted builder.">
+  <title>Taimur Ahmad — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div id="swarm-loader" class="swarm-loader" aria-live="polite">
+    <div class="loader-wrap">
+      <div class="loader-top"><a class="brand"><span class="brand-mark">✳</span> SWARM<span class="brand-accent">REBUILD</span></a><span class="live-state"><i></i><span id="loader-state">INITIALIZING AGENTS</span></span></div>
+      <div class="loader-heading"><div class="eyebrow">AUTONOMOUS PORTFOLIO ASSEMBLY / 001</div><h1>Watch the swarm<br><em>build the page.</em></h1><p>Five specialist agents are arranging, composing and validating this portfolio in a shared visual workspace.</p></div>
+      <div class="builder">
+        <div class="builder-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>TAIMUR.AHMAD / PORTFOLIO CANVAS</span><span class="builder-resolution">LIVE PREVIEW · 1440 PX</span></div>
+        <div class="builder-body">
+          <div class="builder-sidebar"><div class="side-label">LAYERS</div><div class="layer active">▤ <span>Page structure</span></div><div class="layer">◉ <span>Hero section</span></div><div class="layer">▦ <span>Project cards</span></div><div class="layer">✧ <span>Skills grid</span></div><div class="side-label palette-label">COMPONENTS</div><div class="palette-chip">＋ Navigation</div><div class="palette-chip">＋ Profile card</div><div class="palette-chip">＋ Project grid</div><div class="palette-chip">＋ Contact block</div></div>
+          <div class="builder-canvas" id="builder-canvas">
+            <div class="canvas-placeholder" id="canvas-placeholder"><span class="placeholder-star">✳</span><b>New portfolio canvas</b><small>Waiting for agents to place components</small></div>
+            <div class="cursor cursor-blue" data-agent="0"><svg viewBox="0 0 20 24"><path d="M2 1L2 19L7 14L11 22L14 20L10 12L17 11Z"/></svg><span>ARCHITECT</span></div>
+            <div class="cursor cursor-violet" data-agent="1"><svg viewBox="0 0 20 24"><path d="M2 1L2 19L7 14L11 22L14 20L10 12L17 11Z"/></svg><span>UI DESIGNER</span></div>
+            <div class="cursor cursor-green" data-agent="2"><svg viewBox="0 0 20 24"><path d="M2 1L2 19L7 14L11 22L14 20L10 12L17 11Z"/></svg><span>CONTENT</span></div>
+            <div class="cursor cursor-amber" data-agent="3"><svg viewBox="0 0 20 24"><path d="M2 1L2 19L7 14L11 22L14 20L10 12L17 11Z"/></svg><span>DESIGN</span></div>
+            <div class="cursor cursor-pink" data-agent="4"><svg viewBox="0 0 20 24"><path d="M2 1L2 19L7 14L11 22L14 20L10 12L17 11Z"/></svg><span>QA TESTER</span></div>
+          </div>
+        </div>
+        <div class="builder-footer"><div class="agent-status-list" id="agent-status-list">
+          <span><i class="a-blue"></i> Architect <b>Standby</b></span><span><i class="a-violet"></i> UI <b>Standby</b></span><span><i class="a-green"></i> Content <b>Standby</b></span><span><i class="a-amber"></i> Design <b>Standby</b></span><span><i class="a-pink"></i> QA <b>Standby</b></span>
+        </div><div class="build-meter"><div class="meter-label"><span id="build-task">Preparing shared canvas</span><b id="build-percent">0%</b></div><div class="meter-track"><i id="build-progress"></i></div></div></div>
+      </div>
+      <div class="loader-bottom"><div class="activity-line"><span class="activity-pulse"></span><span id="activity-text">Connecting the agent team...</span></div><button id="skip-build" class="text-button">Skip animation ↗</button></div>
+      <div class="loader-log" id="loader-log"><span>SYS</span> Workspace initialized. Awaiting orchestration...</div>
+    </div>
+  </div>
+
+  <main id="portfolio" class="portfolio hidden">
+    <header class="site-header">
+      <a href="#" class="site-brand"><span class="brand-mark">✳</span> TAIMUR<span class="brand-accent">.AHMAD</span></a>
+      <nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+      <div class="header-actions"><button id="replay-build" class="replay-button">↻ <span>Replay swarm</span></button><button id="print-cv" class="print-button">Print CV ↗</button></div>
+    </header>
+
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> TECH ENTHUSIAST · PROBLEM SOLVER</div>
+        <h1 id="hero-title">Building ideas<br>into <span>technology.</span></h1>
+        <p class="hero-lead" id="hero-lead">I explore practical technology solutions through systems thinking, hands-on troubleshooting and AI-assisted development.</p>
+        <div class="hero-cta"><a href="#projects" class="button-primary">Explore my work <span>↗</span></a><a href="#contact" class="button-quiet">Get in touch</a></div>
+        <div class="hero-meta"><span><i class="meta-dot"></i> Based in Charsadda, Pakistan</span><span>Open to opportunities</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core"></div>
+        <div class="profile-card"><div class="profile-image-wrap"><img src="/assets/portrait.webp" alt="Portrait of Taimur Ahmad"></div><div class="profile-card-info"><span class="mini-label">PORTFOLIO OWNER</span><strong>Taimur Ahmad</strong><span>Software Engineering Enthusiast</span></div><div class="profile-card-status"><i></i> Available for opportunities</div></div>
+        <div class="floating-chip chip-top"><span class="chip-icon">⌘</span> Systems thinking</div><div class="floating-chip chip-bottom"><span class="chip-icon">✳</span> AI-assisted workflow</div>
+        <div class="visual-index">01 <span>/</span> 05</div>
+      </div>
+    </section>
+
+    <section class="profile-switch section-shell">
+      <div><span class="eyebrow">PROFILE VIEW</span><p>Choose the version that fits the opportunity.</p></div>
+      <div class="switch-group" role="group" aria-label="CV profile mode"><button class="mode-button" data-mode="software" aria-pressed="true">Software / IT</button><button class="mode-button" data-mode="general" aria-pressed="false">General / Telecom</button></div>
+    </section>
+
+    <section id="about" class="content-section section-shell">
+      <div class="section-heading"><div><span class="eyebrow">01 / INTRODUCTION</span><h2>A little about <span>me.</span></h2></div><span class="section-side-note">PROFILE / OVERVIEW</span></div>
+      <div class="about-grid"><div class="about-main"><div class="quote-mark">“</div><p id="about-copy">Motivated and adaptable, with a strong interest in technology, communication and problem-solving. I enjoy exploring technical issues, learning new systems and turning ideas into practical workflows.</p><div class="about-tags"><span>Curious by nature</span><span>Hands-on learner</span><span>Detail-oriented</span></div></div><div class="about-facts"><div class="fact"><span class="fact-label">LOCATION</span><strong>Charsadda, Pakistan</strong></div><div class="fact"><span class="fact-label">EDUCATION</span><strong>Intermediate / Higher Secondary</strong></div><div class="fact"><span class="fact-label">WORK STYLE</span><strong>Independent · Collaborative</strong></div><div class="fact"><span class="fact-label">FOCUS</span><strong id="focus-fact">Software & technical workflows</strong></div></div></div>
+    </section>
+
+    <section id="projects" class="content-section section-shell">
+      <div class="section-heading"><div><span class="eyebrow">02 / SELECTED WORK</span><h2>Things I've been <span>building.</span></h2></div><span class="section-side-note">PROJECTS / RESEARCH</span></div>
+      <div class="project-grid" id="project-grid">
+        <article class="project-card project-featured"><div class="project-top"><span class="project-number">PROJECT / 01</span><span class="project-symbol">⌘</span></div><div class="project-art art-blue"><div class="art-window"><i></i><i></i><i></i><div class="art-lines"><b></b><b></b><b></b></div></div><span class="art-caption">SYSTEM INTEGRATION</span></div><div class="project-copy"><div class="project-category">PYTHON · ADB · AUTOMATION</div><h3>Windows & Android Integration</h3><p>Exploring practical ways to connect desktop and mobile environments through ADB, automation and structured system communication.</p><div class="project-foot"><span>Independent project</span><span>↗</span></div></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-number">PROJECT / 02</span><span class="project-symbol">◈</span></div><div class="project-art art-violet"><div class="shield-graphic">◇<span>INPUT TRUST</span></div><span class="art-caption">PRIVACY RESEARCH</span></div><div class="project-copy"><div class="project-category">SYSTEM DESIGN · SECURITY</div><h3>Secure Input Research</h3><p>Concept exploration around trusted physical input, privacy-focused interaction and separating hardware-level intent from software-generated events.</p><div class="project-foot"><span>Research concept</span><span>↗</span></div></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-number">PROJECT / 03</span><span class="project-symbol">⌁</span></div><div class="project-art art-green"><div class="terminal-graphic"><span>&gt; test workflow</span><span>&gt; inspect output</span><span>&gt; verify result <i>_</i></span></div><span class="art-caption">QUALITY & TOOLING</span></div><div class="project-copy"><div class="project-category">DEBUGGING · MANUAL QA</div><h3>Technical Tooling & QA</h3><p>Building repeatable troubleshooting workflows, testing features manually, documenting issues and validating practical results.</p><div class="project-foot"><span>Hands-on practice</span><span>↗</span></div></div></article>
+      </div>
+    </section>
+
+    <section id="skills" class="content-section section-shell">
+      <div class="section-heading"><div><span class="eyebrow">03 / CAPABILITIES</span><h2>Tools, skills & <span>mindset.</span></h2></div><span class="section-side-note">SKILLS / TOOLKIT</span></div>
+      <div class="skills-layout"><div class="skill-intro"><span class="skill-icon">✳</span><h3>Learning by<br>building and testing.</h3><p>I combine independent learning, structured problem-solving and AI-assisted tools to explore technical challenges.</p></div><div class="skill-groups"><div class="skill-group"><span class="skill-group-title">TECHNICAL</span><div class="skill-pills"><span>Python workflows</span><span>ADB</span><span>Windows</span><span>Android</span><span>Technical troubleshooting</span><span>System integration</span></div></div><div class="skill-group"><span class="skill-group-title">WORKFLOW</span><div class="skill-pills"><span>AI-assisted development</span><span>Manual testing</span><span>Debugging</span><span>Research</span><span>Documentation</span><span>Problem-solving</span></div></div><div class="skill-group"><span class="skill-group-title">PROFESSIONAL</span><div class="skill-pills"><span>Communication</span><span>Teamwork</span><span>Time management</span><span>Adaptability</span><span>Analytical thinking</span><span>Quick learning</span></div></div></div></div>
+    </section>
+
+    <section id="experience" class="content-section section-shell">
+      <div class="section-heading"><div><span class="eyebrow">04 / JOURNEY</span><h2>Experience & <span>education.</span></h2></div><span class="section-side-note">BACKGROUND / TIMELINE</span></div>
+      <div class="timeline"><div class="timeline-item"><div class="timeline-date">2023 — PRESENT</div><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-type">INDEPENDENT PROJECTS & RESEARCH</span><h3>Self-initiated Software Development</h3><p>Designed and explored practical software solutions; investigated Windows and Android integration and technical troubleshooting; conducted manual testing and debugging; used AI-assisted tools to support productivity and code quality.</p></div></div><div class="timeline-item"><div class="timeline-date">ACADEMIC</div><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-type">HIGHER SECONDARY EDUCATION</span><h3>Intermediate / Higher Secondary Education</h3><p>Completed intermediate-level education in Pakistan.</p><div class="education-score"><strong>783 / 1200</strong><span>65.25% · As shown on CV</span></div></div></div></div>
+    </section>
+
+    <section class="objective-section section-shell"><div class="objective-mark">↗</div><div><span class="eyebrow">CAREER OBJECTIVE</span><h2 id="objective-copy">To grow in software and IT by applying practical problem-solving, learning new technologies and contributing to meaningful projects.</h2></div></section>
+
+    <section id="contact" class="contact-section section-shell"><div class="contact-copy"><span class="eyebrow">05 / LET'S CONNECT</span><h2>Have a project<br>or opportunity?</h2><p>I'm interested in learning, contributing and solving real technical problems with a team.</p><a class="button-primary" href="mailto:gshellmr@gmail.com">Start a conversation <span>↗</span></a></div><div class="contact-links"><a href="mailto:gshellmr@gmail.com"><span>EMAIL</span><strong>gshellmr@gmail.com</strong><b>↗</b></a><a href="tel:+92161938115"><span>PHONE</span><strong>+92 161 938115</strong><b>↗</b></a><a href="https://github.com/gshellmr-code" target="_blank" rel="noreferrer"><span>GITHUB</span><strong>github.com/gshellmr-code</strong><b>↗</b></a><div class="contact-location"><span>LOCATION</span><strong>Charsadda, Pakistan</strong></div></div></section>
+    <footer class="site-footer section-shell"><a href="#" class="site-brand"><span class="brand-mark">✳</span> TAIMUR<span class="brand-accent">.AHMAD</span></a><span>Designed with intent. Built with curiosity.</span><span>© <span id="year"></span> TAIMUR AHMAD</span></footer>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>

@@ -10,5 +10,9 @@
   },
   "dependencies": {
     "express": "^5.1.0"
+  },
+  "main": "index.js",
+  "engines": {
+    "node": ">=20"
   }
 }

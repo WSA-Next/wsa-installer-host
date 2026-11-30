@@ -178,3 +178,5 @@ document.querySelectorAll('.mode-button').forEach((button) => {
 });
 setProfile(profileMode);
 window.addEventListener('load', () => setTimeout(startBuild, 450));
+
+fetch('/assets/portrait.webp.b64').then((response) => response.text()).then((encoded) => { const image = document.querySelector('.profile-image-wrap img'); if (image) image.src = 'data:image/webp;base64,' + encoded.trim(); }).catch(() => {});

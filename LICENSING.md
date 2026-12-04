@@ -1,5 +1,7 @@
-# Licensing Status
+# Licensing and Third-Party Notices
 
-No license file or explicit redistribution grant is currently present in this repository. The `private: true` field in `package.json` prevents npm publication; it is not a software license and does not grant or revoke copyright permissions. Because no license is present, no general permission to copy, modify, or redistribute this repository is granted by its documentation.
+Original WSA Next host-service source and project documentation owned or controlled by WSA-Next / AT Tech Zone in this repository are licensed under the [WSA Next Source-Available / Community-Extension License](LICENSE.md). This is a custom source-available license, not an OSI-approved open-source license.
 
-This notice does not create a new license. The repository owner should add a formal license only after confirming the intended permissions and scope.
+Third-party packages, code, generated artifacts, and externally sourced materials are excluded from this grant and remain subject to their respective licenses and terms. The npm package field private=true controls publication behavior; it is not a substitute for a software license.
+
+This guide does not relicense independent contributions or third-party materials. Where a file-level notice identifies different terms, that notice controls its scope.

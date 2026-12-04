@@ -1,6 +1,6 @@
 # Contributing
 
-This repository is currently a minimal Node.js project scaffold. Its `package.json` identifies a private Express-based portfolio application, with Node.js 20 or later and `start` / `dev` scripts. Confirm the intended application scope with maintainers before proposing product-specific functionality.
+This repository is currently a minimal Node.js project scaffold for an Express-based portfolio application. Its `package.json` sets npm's `private` flag to prevent publication and specifies Node.js 20 or later with `start` / `dev` scripts. Confirm the intended application scope with maintainers before proposing product-specific functionality.
 
 ## Development Setup
 

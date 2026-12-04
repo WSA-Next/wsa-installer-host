@@ -2,7 +2,7 @@
 
 ## Scope
 
-This repository currently contains a minimal Node.js project scaffold whose package metadata describes a private Express-based portfolio application. It does not currently provide enough application source to define a complete runtime attack surface. This policy applies to the repository, its future application code, dependencies, and deployment configuration maintained here.
+This repository currently contains a minimal Node.js project scaffold whose package metadata describes an Express-based portfolio application and sets npm's `private` flag to prevent publication. It does not currently provide enough application source to define a complete runtime attack surface. This policy applies to the repository, its future application code, dependencies, and deployment configuration maintained here.
 
 ## Reporting
 

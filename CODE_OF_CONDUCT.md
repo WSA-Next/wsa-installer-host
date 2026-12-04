@@ -2,7 +2,7 @@
 
 ## Our Commitment
 
-Contributors to WSA Next Installer Host are expected to maintain a respectful, inclusive, and professional environment.
+Contributors to this Node.js portfolio application are expected to maintain a respectful, inclusive, and professional environment.
 
 ## Expected Behavior
 
